@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>HUMBLE AI</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#090710;
+ color:white;
+}
+header{
+ padding:24px;
+ text-align:center;
+ border-bottom:1px solid #b58b32;
+}
+.logo{
+ color:#e4bd62;
+ font-size:30px;
+ font-weight:bold;
+ letter-spacing:3px;
+}
+header p{color:#aaa}
+main{
+ max-width:850px;
+ margin:35px auto;
+ padding:20px;
+}
+h1{text-align:center;color:#e4bd62}
+.intro{text-align:center;color:#bbb}
+.grid{
+ display:grid;
+ grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+ gap:14px;
+ margin-top:30px;
+}
+.card{
+ background:#191326;
+ border:1px solid #72532c;
+ border-radius:14px;
+ padding:22px 10px;
+ text-align:center;
+}
+.card span{font-size:28px}
+.card h3{font-size:16px}
+.chat{
+ margin-top:30px;
+ background:#191326;
+ padding:20px;
+ border-radius:15px;
+}
+input{
+ width:100%;
+ padding:15px;
+ border-radius:10px;
+ border:1px solid #8c6a36;
+ background:#090710;
+ color:white;
+}
+button{
+ width:100%;
+ padding:14px;
+ margin-top:10px;
+ border:0;
+ border-radius:10px;
+ background:#d4aa50;
+ font-weight:bold;
+}
+footer{text-align:center;color:#888;padding:25px}
+</style>
+</head>
+<body>
+<header>
+<div class="logo">HUMBLE AI</div>
+<p>ONE AI. UNLIMITED POSSIBILITIES.</p>
+</header>
+<main>
+<h1>Welcome to HUMBLE AI</h1>
+<p class="intro">Your intelligent assistant for everything.</p>
+<div class="grid">
+<div class="card"><span>💬</span><h3>AI Chat</h3></div>
+<div class="card"><span>🎨</span><h3>AI Images</h3></div>
+<div class="card"><span>🎬</span><h3>AI Video</h3></div>
+<div class="card"><span>🎵</span><h3>AI Music</h3></div>
+<div class="card"><span>🌍</span><h3>AI Translate</h3></div>
+<div class="card"><span>💻</span><h3>AI Coding</h3></div>
+<div class="card"><span>💼</span><h3>AI Business</h3></div>
+</div>
+<div class="chat">
+<h2>Ask HUMBLE AI</h2>
+<input type="text" placeholder="Type your question here...">
+<button>Start Conversation</button>
+</div>
+</main>
+<footer>© 2026 HUMBLE AI | Founded by BARAKA.M.NYANDIKILA</footer>
+</body>
+</html>
